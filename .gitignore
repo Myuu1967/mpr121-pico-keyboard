@@ -1,0 +1,15 @@
+# 公開しないもの
+# 作業記録（他のプロジェクトや予定の話を含む）
+DEVLOG.md
+# ブログの下書き
+blog/
+# 修正前のコードの控え
+backup_*/
+.claude/
+
+# Python・エディタ・OS が作るもの
+__pycache__/
+*.pyc
+.vscode/
+Thumbs.db
+desktop.ini
