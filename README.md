@@ -3,6 +3,8 @@
 MPR121 の12鍵タッチ鍵盤（まりもさん（X:@marimo_linux）の鍵盤）と Raspberry Pi Pico（MicroPython）で作った楽器のコードです。
 単音 → 和音 → エコー → ビブラートと、順番に作っていきました。
 
+解説記事（はてなブログ）：https://tanuki-bayashin.hatenablog.com/entry/2026/12/02/195416
+
 ![装置の全体](images/device.jpg)
 
 ## 使ったもの
