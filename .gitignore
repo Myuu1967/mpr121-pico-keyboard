@@ -5,6 +5,8 @@ DEVLOG.md
 blog/
 # 修正前のコードの控え
 backup_*/
+# 元の写真（GPS などのメタデータを含む）
+photos/
 .claude/
 
 # Python・エディタ・OS が作るもの
